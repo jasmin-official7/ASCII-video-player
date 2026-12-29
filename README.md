@@ -4,11 +4,11 @@
 
 ### Real-Time Colored ASCII & Unicode Block Video Player
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-1.24%2B-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Output](https://img.shields.io/badge/Output-Terminal%20%2B%20Window-0EA5E9?style=for-the-badge&logo=windowsterminal&logoColor=white)
-![Styles](https://img.shields.io/badge/Styles-ASCII%20%26%20Blocks-F59E0B?style=for-the-badge)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-1.24%2B-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Output](https://img.shields.io/badge/Output-Terminal%20%2B%20Window-0EA5E9?style=for-the-badge&logo=windowsterminal&logoColor=white)](#usage)
+[![Styles](https://img.shields.io/badge/Styles-ASCII%20%26%20Blocks-F59E0B?style=for-the-badge)](#preview)
 
 **Play MP4 videos as live TrueColor ASCII or Unicode block art (`░▒▓█`) in your terminal or a dedicated OpenCV window.**
 
