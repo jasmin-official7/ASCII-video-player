@@ -1,6 +1,6 @@
 <div align="center">
 
-# ASCII Art Player
+# ASCII video player
 
 ### Real-Time Colored ASCII & Unicode Block Video Player
 
